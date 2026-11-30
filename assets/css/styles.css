@@ -468,6 +468,148 @@ img {
     background: #3a9fd4;
 }
 
+/* Software detail pages (software/*.html) */
+.detail-hero {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1500px;
+    margin: 40px auto;
+    padding: 0 40px;
+    line-height: 1.6;
+}
+
+/* Text is the focus: it gets ~60% of the width */
+.detail-hero-text {
+    flex: 3;
+    text-align: left;
+}
+
+.detail-hero-media {
+    flex: 2;
+    max-width: 550px;
+}
+
+.detail-title {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.detail-icon {
+    width: 96px;
+    height: 96px;
+}
+
+.detail-hero h1 {
+    color: #4eb2ea;
+    font-size: 72px;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.detail-tagline {
+    margin: 10px 0 20px;
+    font-size: 28px;
+    font-style: italic;
+    color: #cccccc;
+}
+
+.detail-hero-text p {
+    font-size: 20px;
+}
+
+.detail-hero-text .detail-note {
+    font-size: 15px;
+}
+
+.detail-screenshot {
+    display: block;
+    width: 100%;
+    border: 3px solid #4eb2ea;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+/* Stack the hero on narrow screens, like .software-card */
+@media (max-width: 950px) {
+    .detail-hero {
+        flex-direction: column;
+        padding: 0 20px;
+        gap: 20px;
+    }
+
+    .detail-hero-text {
+        text-align: center;
+    }
+
+    .detail-title {
+        justify-content: center;
+    }
+
+    .detail-icon {
+        width: 64px;
+        height: 64px;
+    }
+
+    .detail-hero h1 {
+        font-size: 44px;
+    }
+
+    .detail-tagline {
+        font-size: 22px;
+    }
+
+    .detail-hero-text p {
+        font-size: 17px;
+    }
+}
+
+.detail-note {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #aaaaaa;
+}
+
+.detail-section {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.feature-item {
+    background: #1e1e1e;
+    border: 2px solid #4eb2ea;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.feature-item h4 {
+    margin-top: 0;
+    color: #4eb2ea;
+}
+
+.detail-steps {
+    display: inline-block;
+    text-align: left;
+    max-width: 700px;
+}
+
+.detail-steps li {
+    margin-bottom: 10px;
+}
+
+.detail-center {
+    justify-content: center;
+}
+
 @media (max-width: 768px) {
     .software-image {
         max-width: 300px;

@@ -250,6 +250,20 @@ img {
     border-radius: 0 0 10px 10px;
 }
 
+.alert {
+    padding: 15px;
+    margin: 20px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.alert-warning {
+    color: #856404;
+    background-color: #fff3cd;
+    border-color: #ffeeba;
+}   
+
 /* Style for the video section */
 #Commercial, #Narrative, #reel{
     justify-content: center;

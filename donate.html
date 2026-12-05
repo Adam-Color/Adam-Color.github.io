@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support AdamColor Software</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="icon" href="assets/images/LARGE_Adam_Color_Logo_White_BG.png">
+    <script async src="https://js.stripe.com/v3/buy-button.js"></script>
+</head>
+<body>
+    <section id="download-box">
+        <h2>- Thanks for downloading <span class="software-name"></span>! -</h2>
+        <p id="download-status">Preparing your download...</p>
+        <p>If your download doesn't start, <a href="software.html" id="download-link" class="permissions-link">click here</a>.</p>
+    </section>
+
+    <section>
+        <h3>Support AdamColor Software</h3>
+        <p>This software is free to download. If you find it useful, please consider a donation.<br>
+        The suggested amount is $6.99, but you can change it at checkout.</p>
+        <stripe-buy-button
+          buy-button-id="buy_btn_1UhLjwBGkuPou3m4lpfjAHB1"
+          publishable-key="pk_live_51IWCb1BGkuPou3m40hIUcZu6kOH2jrrc7vJnOO8Rk5U7qaqCYZHrWFZTqT7yCN9JPBMOFeKoYRzQlFjwtQhkMHqP00C1KsIvJW"
+        >
+        </stripe-buy-button>
+    </section>
+
+    <script src="assets/js/download.js"></script>
+
+    <footer>
+        <p>&copy; 2026 AdamColor, LLC</p>
+    </footer>
+
+</body>
+</html>
